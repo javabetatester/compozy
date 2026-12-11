@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 0.8.7 - 2026-12-11
+
+### Testing
+
+- Seed orphaned loop executions with the canonical store timestamp
+
 ## 0.8.6 - 2026-12-11
 
 ### Bug Fixes
@@ -2112,6 +2118,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - _(repo)_ Many improvements
 - _(repo)_ Add cy prefix for skills and memory system
 
+[0.8.7]: https://github.com/compozy/compozy/compare/v0.8.6...v0.8.7
 [0.8.6]: https://github.com/compozy/compozy/compare/v0.8.5...v0.8.6
 [0.8.5]: https://github.com/compozy/compozy/compare/v0.8.4...v0.8.5
 [0.8.4]: https://github.com/compozy/compozy/compare/v0.8.3...v0.8.4
